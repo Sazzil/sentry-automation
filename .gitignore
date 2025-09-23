@@ -44,7 +44,7 @@ MANIFEST
 
 # PyInstaller
 *.manifest
-*.spec
+*.specgit status
 
 # Installer logs
 pip-log.txt
@@ -356,3 +356,43 @@ scripts/dev/
 !tests/
 !src/
 !scripts/setup*
+
+# ===== ANTHROPIC CLAUDE VS CODE EXTENSION =====
+# Claude extension configuration
+   .claude/
+# Claude extension cache and temporary files
+.claude-cache/
+.anthropic-cache/
+claude-extension.log
+anthropic-extension.log
+
+# Claude conversation history and context
+.claude-history/
+.anthropic-history/
+claude-conversations/
+anthropic-conversations/
+
+# Workspace-specific Claude data
+.claude-workspace/
+claude-project-context.json
+anthropic-project-context.json
+
+# Extension temporary and generated files
+*.claude-tmp
+*.anthropic-tmp
+claude-temp/
+anthropic-temp/
+
+# VS Code settings containing API keys (if accidentally created)
+.vscode/claude-api-settings.json
+.vscode/anthropic-api-settings.json
+
+# Extension backup files
+claude-backup/
+anthropic-backup/
+
+# Claude extension logs and debug files
+claude-debug.log
+anthropic-debug.log
+.claude-logs/
+.anthropic-logs/
