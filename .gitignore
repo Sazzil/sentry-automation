@@ -358,8 +358,11 @@ scripts/dev/
 !scripts/setup*
 
 # ===== ANTHROPIC CLAUDE VS CODE EXTENSION =====
+<<<<<<< HEAD
 # Claude extension configuration
    .claude/
+=======
+>>>>>>> 96fb5c6bf7059b931c21c66bd65618ba5867fdae
 # Claude extension cache and temporary files
 .claude-cache/
 .anthropic-cache/
